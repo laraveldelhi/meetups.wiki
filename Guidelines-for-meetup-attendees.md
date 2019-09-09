@@ -1,5 +1,3 @@
-# Guidelines for meetup attendees
-
 ## Registration is must
 
 Registration for the event is must, please do not forget to register for the event, you will be thus updated by all the highlights and information related to event.
